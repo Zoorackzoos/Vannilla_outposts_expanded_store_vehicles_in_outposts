@@ -6,7 +6,7 @@
 	<supportedVersions>
 		<li>1.6</li>
 	</supportedVersions>
-	<packageId>turkler.OutpostsVehicleStorageMod</packageId>
+	<packageId>OutpostsVehicleStorageMod</packageId>
 	<modDependencies>
 		<li>
 			<packageId>SmashPhil.VehicleFramework</packageId>
