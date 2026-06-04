@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = VehicleStorageBetterUI
+build_property.ProjectDir = D:\Program Files x86\Steam\steamapps\common\RimWorld\Mods\Vanilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

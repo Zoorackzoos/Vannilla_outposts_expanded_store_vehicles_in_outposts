@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
 	<name>Vanilla outposts expanded store vehicles in outposts</name>
-	<author>turkler</author>
-	<description>Store your vehicles in a outpost via the world map :DDD</description>
+	<author>Zoorackzoos</author>
+	<description>Lets you store vehicles in Vanilla Expanded Outposts.</description>
 	<supportedVersions>
 		<li>1.6</li>
 	</supportedVersions>
-	<packageId>OutpostsVehicleStorageMod</packageId>
+	<packageId>Zoorackzoos.OutpostsVehicleStorageMod</packageId>
 	<modDependencies>
 		<li>
 			<packageId>SmashPhil.VehicleFramework</packageId>
