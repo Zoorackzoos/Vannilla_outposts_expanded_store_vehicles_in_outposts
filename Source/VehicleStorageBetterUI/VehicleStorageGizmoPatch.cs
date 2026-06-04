@@ -3,6 +3,7 @@ using System.Linq;
 using HarmonyLib;
 using Outposts;
 using RimWorld.Planet;
+using UnityEngine;
 using Vehicles;
 using VehicleStorageMod;
 using Verse;
@@ -12,12 +13,29 @@ namespace VehicleStorageBetterUI
     [HarmonyPatch]
     public static class VehicleStorageGizmoPatch
     {
-        /// <summary>
-        /// Adds Store and Retrieve vehicle buttons to the outpost's caravan gizmos,
-        /// but only when the outpost has a CompVehicleStorage component.
-        /// Store button: visible when caravan has at least one VehiclePawn.
-        /// Retrieve button: visible when storage has at least one vehicle stored.
-        /// </summary>
+        private static Texture2D _storeIcon;
+        private static Texture2D _retrieveIcon;
+
+        private static Texture2D StoreIcon
+        {
+            get
+            {
+                if (_storeIcon == null)
+                    _storeIcon = ContentFinder<Texture2D>.Get("UI/StoreVehicle", false) ?? BaseContent.BadTex;
+                return _storeIcon;
+            }
+        }
+
+        private static Texture2D RetrieveIcon
+        {
+            get
+            {
+                if (_retrieveIcon == null)
+                    _retrieveIcon = ContentFinder<Texture2D>.Get("UI/RetrieveVehicle", false) ?? BaseContent.BadTex;
+                return _retrieveIcon;
+            }
+        }
+
         [HarmonyPatch(typeof(Outpost), nameof(Outpost.GetCaravanGizmos))]
         [HarmonyPostfix]
         public static IEnumerable<Gizmo> GetCaravanGizmos_Postfix(
@@ -25,11 +43,9 @@ namespace VehicleStorageBetterUI
             Outpost __instance,
             Caravan caravan)
         {
-            // Pass through all existing gizmos untouched
             foreach (var gizmo in __result)
                 yield return gizmo;
 
-            // Only add our buttons if this outpost has vehicle storage
             var storage = __instance.GetComponent<CompVehicleStorage>();
             if (storage == null)
                 yield break;
@@ -42,7 +58,7 @@ namespace VehicleStorageBetterUI
             {
                 defaultLabel = "Store vehicles",
                 defaultDesc  = "Move vehicles from this caravan into the outpost for storage.",
-                icon         = Verse.TexButton.Drop,
+                icon         = StoreIcon,
                 action       = () => Find.WindowStack.Add(
                     new Dialog_ManageVehicles(
                         __instance, caravan, storage,
@@ -50,7 +66,7 @@ namespace VehicleStorageBetterUI
             };
             if (!hasVehiclesInCaravan)
             {
-                storeCmd.Disabled      = true;
+                storeCmd.Disabled       = true;
                 storeCmd.disabledReason = "No vehicles in caravan.";
             }
             yield return storeCmd;
@@ -62,7 +78,7 @@ namespace VehicleStorageBetterUI
             {
                 defaultLabel = "Retrieve vehicles",
                 defaultDesc  = "Move stored vehicles from this outpost back into the caravan.",
-                icon         = Verse.TexButton.SelectOverlappingNext,
+                icon         = RetrieveIcon,
                 action       = () => Find.WindowStack.Add(
                     new Dialog_ManageVehicles(
                         __instance, caravan, storage,
