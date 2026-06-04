@@ -4,3 +4,7 @@ D:\Program Files x86\Steam\steamapps\common\RimWorld\Mods\Vanilla_outposts_expan
 D:\Program Files x86\Steam\steamapps\common\RimWorld\Mods\Vanilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\obj\Debug\VehicleStorageBetterUI.AssemblyInfo.cs
 D:\Program Files x86\Steam\steamapps\common\RimWorld\Mods\Vanilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\obj\Debug\VehicleStorageBetterUI.csproj.CoreCompileInputs.cache
 D:\Program Files x86\Steam\steamapps\common\RimWorld\Mods\Vanilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\obj\Debug\VehicleStorageBetterUI.sourcelink.json
+D:\Program Files x86\Steam\steamapps\common\RimWorld\Mods\Vanilla_outposts_expanded_store_vehicles_in_outposts\1.6\Assemblies\VehicleStorageBetterUI.dll
+D:\Program Files x86\Steam\steamapps\common\RimWorld\Mods\Vanilla_outposts_expanded_store_vehicles_in_outposts\1.6\Assemblies\VehicleStorageBetterUI.pdb
+D:\Program Files x86\Steam\steamapps\common\RimWorld\Mods\Vanilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\obj\Debug\VehicleStorageBetterUI.dll
+D:\Program Files x86\Steam\steamapps\common\RimWorld\Mods\Vanilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\obj\Debug\VehicleStorageBetterUI.pdb

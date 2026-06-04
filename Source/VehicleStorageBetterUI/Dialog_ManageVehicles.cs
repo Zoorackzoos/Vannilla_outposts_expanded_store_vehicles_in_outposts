@@ -5,6 +5,7 @@ using RimWorld;
 using RimWorld.Planet;
 using UnityEngine;
 using Vehicles;
+using VehicleStorageMod;
 using Verse;
 using Verse.Sound;
 

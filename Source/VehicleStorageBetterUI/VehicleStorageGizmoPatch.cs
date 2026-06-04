@@ -4,6 +4,7 @@ using HarmonyLib;
 using Outposts;
 using RimWorld.Planet;
 using Vehicles;
+using VehicleStorageMod;
 using Verse;
 
 namespace VehicleStorageBetterUI
