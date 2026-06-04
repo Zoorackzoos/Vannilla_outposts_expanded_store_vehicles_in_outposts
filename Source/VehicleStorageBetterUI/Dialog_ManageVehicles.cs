@@ -111,7 +111,7 @@ namespace VehicleStorageBetterUI
             y += SubtitleH + 4f;
 
             // Scroll list
-            float bottomAreaH = ButtonH * 2f + ButtonGap + 16f;
+            float bottomAreaH = ButtonH + 12f;
             float listH       = rows.Count * RowHeight;
             Rect  outerRect   = new Rect(0f, y, inRect.width, inRect.height - y - bottomAreaH);
             Rect  viewRect    = new Rect(0f, 0f, outerRect.width - ScrollBarW, listH);
@@ -174,23 +174,16 @@ namespace VehicleStorageBetterUI
         // ── bottom buttons ────────────────────────────────────────────────────
         private void DrawBottomButtons(Rect inRect, float y)
         {
-            float halfW   = inRect.width / 2f;
-            float padding = 4f;
+            float totalW    = 4 * ButtonW + 3 * ButtonGap;
+            float startX    = (inRect.width - totalW) / 2f;
 
-            // Cancel on the left half, centered within it
-            Rect cancelRect = new Rect(padding, y, halfW - padding * 2f, ButtonH);
+            Rect cancelRect   = new Rect(startX,                             y, ButtonW, ButtonH);
+            Rect selAllRect   = new Rect(startX + ButtonW + ButtonGap,       y, ButtonW, ButtonH);
+            Rect deselAllRect = new Rect(startX + 2 * (ButtonW + ButtonGap), y, ButtonW, ButtonH);
+            Rect confirmRect  = new Rect(startX + 3 * (ButtonW + ButtonGap), y, ButtonW, ButtonH);
 
-            // Confirm on the right half, centered within it
-            string confirmLabel = mode == Mode.Store ? "Store" : "Retrieve";
-            Rect confirmRect = new Rect(halfW + padding, y, halfW - padding * 2f, ButtonH);
-
-            // Select All / Deselect All sit above the main buttons
-            float selY       = y - ButtonH - ButtonGap;
-            float selBtnW    = (inRect.width - ButtonGap * 3f) / 2f;
-            Rect selAllRect  = new Rect(ButtonGap, selY, selBtnW, ButtonH);
-            Rect deselAllRect = new Rect(ButtonGap * 2f + selBtnW, selY, selBtnW, ButtonH);
-
-            if (Widgets.ButtonText(cancelRect, "CancelButton".Translate()))
+            if (Widgets.ButtonText(cancelRect, "CancelButton".Translate(), true, true, true,
+                    TextAnchor.MiddleCenter))
                 Close();
 
             if (Widgets.ButtonText(selAllRect, "Select all"))
@@ -207,7 +200,9 @@ namespace VehicleStorageBetterUI
 
             bool anySelected = rows.Any(r => r.selected);
             if (!anySelected) GUI.color = Color.gray;
-            if (Widgets.ButtonText(confirmRect, confirmLabel) && anySelected)
+            string confirmLabel = mode == Mode.Store ? "Store" : "Retrieve";
+            if (Widgets.ButtonText(confirmRect, confirmLabel, true, true, true,
+                    TextAnchor.MiddleCenter) && anySelected)
                 Confirm();
             GUI.color = Color.white;
         }

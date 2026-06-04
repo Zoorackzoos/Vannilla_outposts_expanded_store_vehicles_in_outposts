@@ -21,7 +21,7 @@ namespace VehicleStorageBetterUI
             get
             {
                 if (_storeIcon == null)
-                    _storeIcon = ContentFinder<Texture2D>.Get("UI/StoreVehicle", false) ?? BaseContent.BadTex;
+                    _storeIcon = ContentFinder<Texture2D>.Get("StoreVehicle", false) ?? BaseContent.BadTex;
                 return _storeIcon;
             }
         }
@@ -31,7 +31,7 @@ namespace VehicleStorageBetterUI
             get
             {
                 if (_retrieveIcon == null)
-                    _retrieveIcon = ContentFinder<Texture2D>.Get("UI/RetrieveVehicle", false) ?? BaseContent.BadTex;
+                    _retrieveIcon = ContentFinder<Texture2D>.Get("RetrieveVehicle", false) ?? BaseContent.BadTex;
                 return _retrieveIcon;
             }
         }
