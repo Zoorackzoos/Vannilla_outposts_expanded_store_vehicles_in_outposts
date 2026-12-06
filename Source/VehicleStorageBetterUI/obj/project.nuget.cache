@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "oUcOmn0JseI=",
+  "dgSpecHash": "s4EqAGDJK4g=",
   "success": true,
-  "projectFilePath": "D:\\Program Files x86\\Steam\\steamapps\\common\\RimWorld\\Mods\\Vanilla_outposts_expanded_store_vehicles_in_outposts\\Source\\VehicleStorageBetterUI\\VehicleStorageBetterUI.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\User\\Desktop\\2 code_stuff\\0 personal\\C#_code\\rimworld\\mods\\created_by_me\\Vannilla_outposts_expanded_store_vehicles_in_outposts\\Source\\VehicleStorageBetterUI\\VehicleStorageBetterUI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\User\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net48\\1.0.3\\microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg.sha512"
+  ],
   "logs": []
 }
