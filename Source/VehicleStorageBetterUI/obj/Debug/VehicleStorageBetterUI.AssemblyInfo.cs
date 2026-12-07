@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VehicleStorageBetterUI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b50f2d47ccbb612e09af4b845304892c8e750b0d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+057a90a43c712d274eed1872de40a7b65e274d74")]
 [assembly: System.Reflection.AssemblyProductAttribute("VehicleStorageBetterUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VehicleStorageBetterUI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

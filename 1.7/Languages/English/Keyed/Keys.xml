@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+	<SHWIFTY_Store>Store {0} at {1}</SHWIFTY_Store>
+	<SHWIFTY_Retrieve>Retrieve {0} from {1}</SHWIFTY_Retrieve>
+	<SHWIFTY_VehiclesInStorage>{0} vehicles in storage</SHWIFTY_VehiclesInStorage>
+</LanguageData>

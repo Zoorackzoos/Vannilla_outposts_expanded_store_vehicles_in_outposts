@@ -8,3 +8,13 @@ D:\Program Files x86\Steam\steamapps\common\RimWorld\Mods\Vanilla_outposts_expan
 D:\Program Files x86\Steam\steamapps\common\RimWorld\Mods\Vanilla_outposts_expanded_store_vehicles_in_outposts\1.6\Assemblies\VehicleStorageBetterUI.pdb
 D:\Program Files x86\Steam\steamapps\common\RimWorld\Mods\Vanilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\obj\Debug\VehicleStorageBetterUI.dll
 D:\Program Files x86\Steam\steamapps\common\RimWorld\Mods\Vanilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\obj\Debug\VehicleStorageBetterUI.pdb
+C:\Users\User\Desktop\2 code_stuff\0 personal\C#_code\rimworld\mods\created_by_me\Vannilla_outposts_expanded_store_vehicles_in_outposts\1.7\Assemblies\VehicleStorageBetterUI.dll
+C:\Users\User\Desktop\2 code_stuff\0 personal\C#_code\rimworld\mods\created_by_me\Vannilla_outposts_expanded_store_vehicles_in_outposts\1.7\Assemblies\VehicleStorageBetterUI.pdb
+C:\Users\User\Desktop\2 code_stuff\0 personal\C#_code\rimworld\mods\created_by_me\Vannilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\obj\Debug\VehicleStorageBetterUI.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\2 code_stuff\0 personal\C#_code\rimworld\mods\created_by_me\Vannilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\obj\Debug\VehicleStorageBetterUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\2 code_stuff\0 personal\C#_code\rimworld\mods\created_by_me\Vannilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\obj\Debug\VehicleStorageBetterUI.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\2 code_stuff\0 personal\C#_code\rimworld\mods\created_by_me\Vannilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\obj\Debug\VehicleStorageBetterUI.AssemblyInfo.cs
+C:\Users\User\Desktop\2 code_stuff\0 personal\C#_code\rimworld\mods\created_by_me\Vannilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\obj\Debug\VehicleStorageBetterUI.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\2 code_stuff\0 personal\C#_code\rimworld\mods\created_by_me\Vannilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\obj\Debug\VehicleStorageBetterUI.sourcelink.json
+C:\Users\User\Desktop\2 code_stuff\0 personal\C#_code\rimworld\mods\created_by_me\Vannilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\obj\Debug\VehicleStorageBetterUI.dll
+C:\Users\User\Desktop\2 code_stuff\0 personal\C#_code\rimworld\mods\created_by_me\Vannilla_outposts_expanded_store_vehicles_in_outposts\Source\VehicleStorageBetterUI\obj\Debug\VehicleStorageBetterUI.pdb

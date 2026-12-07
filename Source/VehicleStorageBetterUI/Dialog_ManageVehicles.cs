@@ -215,15 +215,17 @@ namespace VehicleStorageBetterUI
 
             if (mode == Mode.Store)
             {
-                // Get the VehicleCaravan reference if available
                 var vehicleCaravan = caravan as Vehicles.World.VehicleCaravan;
-                foreach (var vehicle in selected)
+                if (vehicleCaravan != null)
                 {
-                    if (vehicleCaravan != null)
-                        storage.StoreVehicleFromCaravan(vehicleCaravan, vehicle);
-                    else
+                    // One batch call: the caravan is rebuilt once, so every selected vehicle is stored.
+                    storage.StoreVehiclesFromCaravan(vehicleCaravan, selected);
+                }
+                else
+                {
+                    // Fallback: manually move the vehicles
+                    foreach (var vehicle in selected)
                     {
-                        // Fallback: manually move the vehicle
                         caravan.RemovePawn(vehicle);
                         storage.storage.TryAdd(vehicle);
                     }
@@ -231,8 +233,7 @@ namespace VehicleStorageBetterUI
             }
             else // Retrieve
             {
-                foreach (var vehicle in selected)
-                    storage.RetrieveVehicleToCaravan(caravan, vehicle);
+                storage.RetrieveVehiclesToCaravan(caravan, selected);
             }
 
             Close();
