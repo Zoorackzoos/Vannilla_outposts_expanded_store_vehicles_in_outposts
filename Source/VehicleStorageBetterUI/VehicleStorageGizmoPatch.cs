@@ -10,31 +10,18 @@ using Verse;
 
 namespace VehicleStorageBetterUI
 {
+    // [StaticConstructorOnStartup] makes RimWorld run this class's static constructor on the main
+    // thread during startup. Textures may only be loaded on the main thread, so the icons are
+    // loaded here (once) instead of lazily.
+    [StaticConstructorOnStartup]
     [HarmonyPatch]
     public static class VehicleStorageGizmoPatch
     {
-        private static Texture2D _storeIcon;
-        private static Texture2D _retrieveIcon;
+        private static readonly Texture2D StoreIcon =
+            ContentFinder<Texture2D>.Get("StoreVehicle", false) ?? BaseContent.BadTex;
 
-        private static Texture2D StoreIcon
-        {
-            get
-            {
-                if (_storeIcon == null)
-                    _storeIcon = ContentFinder<Texture2D>.Get("StoreVehicle", false) ?? BaseContent.BadTex;
-                return _storeIcon;
-            }
-        }
-
-        private static Texture2D RetrieveIcon
-        {
-            get
-            {
-                if (_retrieveIcon == null)
-                    _retrieveIcon = ContentFinder<Texture2D>.Get("RetrieveVehicle", false) ?? BaseContent.BadTex;
-                return _retrieveIcon;
-            }
-        }
+        private static readonly Texture2D RetrieveIcon =
+            ContentFinder<Texture2D>.Get("RetrieveVehicle", false) ?? BaseContent.BadTex;
 
         [HarmonyPatch(typeof(Outpost), nameof(Outpost.GetCaravanGizmos))]
         [HarmonyPostfix]
