@@ -19,6 +19,11 @@
 			<displayName>Vanilla Expanded Framework</displayName>
 			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=1854607105</steamWorkshopUrl>
 		</li>
+		<li>
+			<packageId>Rockets.LandOnOutposts</packageId>
+			<displayName>Vanilla Outposts Expanded: Land On Outposts</displayName>
+			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3691989082</steamWorkshopUrl>
+		</li>
 	</modDependencies>
 	<loadAfter>
 		<li>SmashPhil.VehicleFramework</li>
